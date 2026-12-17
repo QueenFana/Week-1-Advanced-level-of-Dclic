@@ -1,0 +1,74 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: beige;
+  color: #1d2433;
+}
+
+main{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.banniere{
+  background: #1ea1ec;
+  color: #fff;
+  padding: 28px 24px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.banniere h1{
+  margin: 0 0 12px;
+  font-size: 1.7rem;
+}
+
+.salutation{
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: green;
+}
+
+section h2{
+  margin: 32px 0 14px;
+  color: #123c7a;
+}
+
+.grille{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.carte{
+  background: rgb(219, 147, 13);
+  color: white;
+  border: 1px solid #d5dbe8;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.carte h3{
+  margin: 0 0 8px;
+}
+
+.carte p{
+  margin: 10px 0 0;
+  line-height: 1.5; 
+}
+
+.duree{
+  display: inline-block;
+  background: #e8eefb;
+  color: #123c7a;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: .85rem;
+}
+
